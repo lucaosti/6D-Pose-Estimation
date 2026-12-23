@@ -6,12 +6,10 @@
 
 This project was developed as part of the **Advanced Machine Learning** course examination at [Politecnico di Torino](https://www.polito.it/), under the supervision of Professor [Tatiana Tommasi](https://www.polito.it/personale?p=051287) and Assistant Professor [Stephany Ortuno Chanelo](https://www.polito.it/personale?p=stephany.ortuno).
 
-| Name | Email |
-|------|-------|
-| [Matin Bayramli](https://github.com/matinbyrml) | s330991@studenti.polito.it |
-| [Alessio Meini](https://github.com/Tartayoshi) | alessio.meini@studenti.polito.it |
-| [Luca Ostinelli](https://github.com/lucaosti) | luca.ostinelli@studenti.polito.it |
-| [Luca Visconti](https://github.com/longobucco) | s348650@studenti.polito.it |
+- [Matin Bayramli](https://github.com/matinbyrml)
+- [Alessio Meini](https://github.com/Tartayoshi)
+- [Luca Ostinelli](https://github.com/lucaosti)
+- [Luca Visconti](https://github.com/longobucco)
 
 ## Overview
 
